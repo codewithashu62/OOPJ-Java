@@ -1,5 +1,3 @@
-# OOPJ-Java
-Object Oriented Programming Using Java | Semester 3 | Java Programs, Concepts and Practical Implementations
 # OOPJ – Object Oriented Programming Using Java ☕
 
 A collection of Java programs, practical implementations, and concepts covered during my Semester 3 OOPJ coursework.
