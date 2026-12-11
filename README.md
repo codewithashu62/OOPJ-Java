@@ -4,6 +4,7 @@ A collection of Java programs, practical implementations, and concepts covered d
 
 ## 📚 Repository Structure
 | Unit | Topics |
+|---|---|
 | Unit 1 | OOP Concepts, Inheritance, Polymorphism, Exception Handling, Multithreading |
 | Unit 2 | Java Collections Framework |
 | Unit 3 | Advanced Java Features |
